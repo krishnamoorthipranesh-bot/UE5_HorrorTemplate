@@ -42,4 +42,4 @@ Embed or link images and videos showing off the project’s functionality and lo
 
 Example Markdown for images:
 ```markdown
-![Title Screen](docs/images/screenshot1.png)
+![Title Screen](docs/images/TPSH_1.png)
