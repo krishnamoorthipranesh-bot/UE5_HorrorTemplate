@@ -38,8 +38,11 @@ Provide a brief description of your project:
 
 ## Screenshots & Clips
 
-Embed or link images and videos showing off the project’s functionality and look.
+Embed or link images and videos showing off the project's functionality and look.
 
 Example Markdown for images:
-```markdown
+-```markdown
 ![Title Screen](docs/images/TPSH_1.png)
+-```
++![Title Screen](docs/images/TPSH_1.png)
+
