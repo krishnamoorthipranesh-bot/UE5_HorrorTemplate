@@ -40,5 +40,5 @@ Provide a brief description of your project:
 
 Embed or link images and videos showing off the project's functionality and look.
 
-+![Title Screen](docs/images/TPSH_1.png)
+![Title Screen](docs/images/TPSH_1.png)
 
