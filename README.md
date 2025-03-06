@@ -40,6 +40,20 @@ Provide a brief description of your project:
 
 Embed or link images and videos showing off the project's functionality and look.
 
+-- GAME LEVEL --
 ![Title Screen](docs/images/TPSH_1.png)
 ![Title Screen](docs/images/TPSH_2.png)
+-- DEMO LEVEL --
+![Title Screen](docs/images/DemoScene01.png)
+![Title Screen](docs/images/DemoScene02.png)
+![Title Screen](docs/images/DemoScene03.png)
+![Title Screen](docs/images/DemoScene04.png)
+![Title Screen](docs/images/DemoScene05.png)
+![Title Screen](docs/images/DemoScene06.png)
+![Title Screen](docs/images/DemoScene07.png)
+![Title Screen](docs/images/DemoScene08.png)
+![Title Screen](docs/images/DemoScene09.png)
+![Title Screen](docs/images/DemoScene10.png)
+
+
 
