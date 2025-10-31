@@ -1,4 +1,4 @@
-# MyHorrorTemplateUE5
+# My Horror Template UE5
 
 A horror-focused Unreal Engine 5 template with spooky atmosphere presets, dynamic lighting, AI enemies, and more.  
 This template helps developers quickly prototype and build horror experiences in UE5.
