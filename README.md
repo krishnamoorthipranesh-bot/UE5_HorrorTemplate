@@ -15,15 +15,6 @@ A horror-focused Unreal Engine 5 template with spooky atmosphere presets, dynami
 
 ---
 
-## Overview
-
-Provide a brief description of your project:
-- Why you created this template
-- What goals it serves
-- What kind of horror experiences it can be used for
-
----
-
 ## Features
 
 - **Atmospheric Lighting**: Pre-setup post-processing and lighting for horror mood.
